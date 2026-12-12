@@ -8,4 +8,4 @@ All public work lives in the org: [github.com/Junemind](https://github.com/Junem
 - [june-bench](https://github.com/Junemind/june-bench) - reproducible benchmark suite, June vs Cognee in one command
 - [june-mcp](https://github.com/Junemind/june-mcp) - MCP server, so agents like Claude can use June as a tool
 
-Site: [june.januraine.ai](https://june.januraine.ai)
+Site: [june.januraine.ai](https://junemind.com)
